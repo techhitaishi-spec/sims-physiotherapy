@@ -1,0 +1,821 @@
+{
+ "clinic/gait-trainer": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAsAA4BaJYgCdADHZ6ZnCEoAAP5zKXj3iOtgnye/qI//o5ZVQqQ0OpDmcUBHb8RgY4IRab+WKhf1hl4bZoAsO1rh2QMNuyuAyWiR3XAAAA=="
+ },
+ "children/play-therapy": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACwAQCdASoQAAsAA4BaJbACdABveDwAAPyg0k+m5zXW4LgoKCeqKbZycvs9ZT3TrfoX0zLydWM7vGMVmgStQCFZA6qDNK0LJr0W+FYC2UNjLPLxDvx99ZRRSw2h+cSSraJJo0AA"
+ },
+ "teaching/bedside-demonstration": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwAgCdASoQAAsAA4BaJagCsAYtBy4KwHLmg1XgAMxOH2LCHEFPPb+6l6jHx1pF9Xc07wn6H07+knwmhygDa940iUV8TYh8jM9RlTpbLnUIFb4EznvOiB9KW6D56X8zC3onAAAA"
+ },
+ "clinic/knee-therapy": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJYgCw7C4Xhq7gofAAP70OkYVJCRXhvonDjz0ek+pVQSyWy5C31IEId6InJHiHjsAA0t6Y0OoD7HGaOdc3+uR/7sSKWh0JFGu2DqkJPJAAA=="
+ },
+ "teaching/students-taking-notes": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAsAA4BaJYwAAv9YrPfPz9AAAP5aEVF+WGu4eiksN8LY+RjBO+/Dk7jxIYU+sSODKS/pQfXHW0e2BRcdo+iq/RVmHo/Ehvo3yS7cbm/wCwAA"
+ },
+ "clinic/hip-and-knee-exercise": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABQAgCdASoQAAsAA4BaJbACdAYvrtmsfmr7RwAA/u0gCZho7SMYIkP9/hVBYDzps6XAUf1VsyQ6Y7q5Ds3pRoCaNI8drZSE/b0qKG9zWDt0/Zji/UiKHTL913tPjM2W1wZ4Z/qWwCposxG9k1C9RTqj5AAAAA=="
+ },
+ "clinic/first-consultation": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJaACdAD1gS7hnYAA/sPvN8G0mGdORuF+HaMLh8lw0M3w9N0fzU/83tr9bxlMiF2xDk9k1u5FP5LQ7p08gE9DpeSi0VF1FdadPiBAAAA="
+ },
+ "clinic/reading-a-scan": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAADQAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JYgAAT8IAdM/xuWC72QAA/rbmniUpYB3zUvFE67oyko4ZAj873KFkxvFPrBOKQXDg+Hi74FtjYZC81yJvD0NbDcMuPHqfEkG/lzs++lJ1wriOWjfWJU8R6uWrO9VBWAYTaEPXRq3QS4jrDsg+GSQXzYQKK5aRalDRgvdBiiQF0gAA"
+ },
+ "clinic/nerve-stimulation": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAQBACdASoQABgAPu1mqk4ppaOiMAgBMB2JZgC7AYx2UyGxk0/djIK8AADdoIbc+c6HtlNcO/OzqAt1TXyJ+eFsOIKZux8oWPIYBcfrYyD/A2zNWDRT4eXHONxlXs3tQCAollJY50SwYs2fH6SCaH1LAiJV8XrhgFtssbdAFwD/vatgFMIQFnhS2RHYxmvHaThhZMlLsLjYzSzDo5aGPn5n/6xU4AMoJSDsL4AA"
+ },
+ "clinic/shoulder-pulley": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUABETixyG3gFQ4AA/e6eXvBzyIc6F2GdGf+Tk/LAwj67l/xHMNUVhEllXS3YRkoy/mGKxJUQdehodjunj8HVlfUXuBLYg/yU7b7OZ7bdGXyDwGPr1kbp2w9A+aQftg40hqF1H1AK1Q0u9i0kAAA="
+ },
+ "children/reaching-for-toys": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbAC7MoEUbAQ3psavrXbF1pSTxAAAy+2GwtNLlaW/gcPCE9n/pHHM2eeNPxX53k9TFUgHmIpXYA6cZPxbrNMmXulXiZfpNXCeJmMdAQxkHnl3wgXuYhq4g4HU+f+O0Th3km7K/bvfs3XcQEUMv9lvudaREuNEGwbGQX+chj6VAR6hZWfuSMfB/+Du/Hf4CXI/zEo58MwTnjU5IeNHqgAA"
+ },
+ "clinic/balance-at-the-bars": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgC7AYxs3gmxykcYRrgy+lQAAP7U0b2DuEg+kcy2inaK+4GWZFTX7fqU2j65nc/uGj8KIOiHJhSPH7q3LcV+CbGrFxS0l3YhlGC70V85aWx3COurcVsIrhT/HJSW/gBKMVgeRusWS8KbXSwgHJa2vrEcnOdF8Pl1ZZ6gm/FyFBg4IOF/rUn4267x4C8JiAA="
+ },
+ "clinic/body-support-treadmill": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYgAAWVEhnx7dIbrC7x2AAOCWkt7kxuP6zNu59ofKM/fOPuNOKz9RtpzfDX8NdgmmBhduiTyDCl3j0OgT69yIBR8UGXia7wle79t2akrzShrX9FsSJYU+9iS+xyLO8pQpXr5ldHDCxsOtJU+s7jNojCpua2+n1cgAAA=="
+ },
+ "labs/swiss-ball-wall": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJagCdAEO6a9pAugA995e8CRZiY5X2G0AmuD+LoGeSA+rQYuxfDCFNaR3acSUwosXJ2E0km3qUm1bi6TDkiQAAAA="
+ },
+ "labs/electrotherapy-bays": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAsAA4BaJYwC7AEQ7KzC22wAAP5mN8TWFAcE2lu+AVaQGNcKqdOJbn0H/JO1e9PJ4FS1ylCWS0HxBJD3AAAA"
+ },
+ "labs/traction-table": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBdmUI8DBTf0cuNlrpTo8mbZ+wAA/j/V/pmaQq0o0TkG1t59271jly/47NaCKhSH9IxmXbBh7ptn9nofv4HFnv5iWpBVswAQ1y5jMYAzwylHOSNQFaahBJH0nrb9yQF9m1LmWMU4fAAA"
+ },
+ "children/child-development-centre": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoQAAsAA4BaJbAC7ADuXiIDgADOI09/AFMD+dwfZGgq+Cei7lUErhGTqjhFNMWnTKv0ZBC+seJRRjZTBcnNpehcpFjoM+xbsLDiA++p4H9AR/Q9cAmAAA=="
+ },
+ "labs/exercise-therapy-hall": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAsAA4BaJZACdAC5id3SrAAA/OqpDDoxtoyTYT2SqkFFdeyHyNEyp9GygXy8ZLLspD68C1eyS6sGZb3lMHgAAAA="
+ },
+ "teaching/full-lecture-hall": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAQCdASoQAAsAA4BaJZQAAUku93oAAP4IDF6eaKUEXju8asWPrH2MPds6W5JFe9REVVq8xV9Ozaa8A2LnApqmdCPi7XCF4VODAK7bPAA="
+ },
+ "campus/garden-corridor": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAsAA4BaJYgAAv0OkSeFFgAA/vJbEjuYWxkdm9M019Fku9Tl4zhdxetGbK4RmZeRrSBoRLK6QYmz/KXtEGTWrhO5JF+tCPOH6qxB7cgAAA=="
+ },
+ "campus/conversation-outdoors": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJZgCdADbcPRxa0MAAP7c8TkeKP/cYdSj8kr17L6es5XG2v1Cv22CWBx8RfxInoUU/0e249WIK5gsWjxZJvCDoaH7gpFZ26Zi5Q8LncDtvgAA"
+ },
+ "teaching/lecture-with-questions": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAsAA4BaJZQCw7EDxUXX+p6oAAD8i+RLLSTE+NcrAO5q86P4/2eFNiT7Mmkr6pCAx4DDWjrbaXVlHDLIOUMxuZ0J8hIXQH0s6kVnL/Xb/AHo4AA="
+ },
+ "teaching/lecture-rows": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJZQAAxNkJRQK+AAA/dWtF338px7aj8j0TZRPOziVvXr1Zobf9G2S1m0/vq09uhWY5G4uxcjID7f8Z6vRjPedtqva6zUeXIGB8ASxgAA="
+ },
+ "teaching/writing-notes": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAgCdASoQAAsAA4BaJbAAD4lttqusMPzyewAA/smb6hmrJPCQlZcQK3SIJxG0i1eTwzYUizQLDW2lC0mS8Hh6gbliczAeNK02O4i0iCBzO0o0cFfSKOwDglCPTFP5bD8Maa21DoAAAA=="
+ },
+ "teaching/practical-at-the-couch": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAsAA4BaJZgC7ADdZeONVKSIgAD3LQaOoyOXkYLmM1IMmof4YE5Q7h+nz/+kcW8xPHytUAXkb4FSiRLOnzugV0wr4FKNqcIB/Mc+qC0Jc0awuivqVrDJkXnwAA=="
+ },
+ "teaching/first-year-notes": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQAgCdASoQAAsAA4BaJbACdADhciNCFxYAAP1P/fiGBDMdEsAE6h4Iyj+YK6um654jGRQMorxwEVwBPXNKDUl1FvaaTApRqFfjryKkdE/ZtgQAnRQts0xETjYOSjkzqI+2SjxvoAAAAA=="
+ },
+ "teaching/assessment-practice": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAsAA4BaJYgCdADvbkxJnAAA/IO6jaKfyEs4hA37EzRhEsoBpxV24Z/FYQ0vJsmMeo8CnHkgemLzT0K78+Vkjya1kTP5GkE77B41KrN94zwqxi85osSZ7a/AAA=="
+ },
+ "clinic/leg-raise-exercise": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwAgCdASoQAAsAA4BaJbAC7H8BjALT6rMEBmzQAP7vZqdndMdYbBpdJsYKnnYOY0/bjRKZRvsaF5meLzHnhVPppV1D/LZep7srbZUKzyZsHHyLalrDKgysOo+peGXO9dwuIOAA"
+ },
+ "teaching/heart-lecture": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAsAA4BaJYwC7AEM2OGhFQAA+IsL/NXXuets0L99+rYbmVNDN7W50YK39zTvr8KQzLuH9WR0Tqvac9IkjI0YzfjQAAAA"
+ },
+ "clinic/overhead-reach": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABgAPu1mqk2ppaQiMAgBMB2JQBOmUABWjJSfm9QkyCo1M4AA/e6D/CLi7aSpZkxWE8Nr6caYcKOKCFQ0qy76HbZq2Wx0OG09tWgljrB8of1/sl5JlpO4sKIlqv8Sl1smWLGTBsyZ8PxZ8Zx0QEEtfQOh2pqEuMAAAA=="
+ },
+ "teaching/hall-from-the-back": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJZQCdAYubujQS0lUAAD+Ar2zgEi4oVri5gGcAXuDWRRrZkAEyIWrB8kwbbWNfLcGPCTrjTX89joXT7DuOknm6mPIIBaWwAA="
+ },
+ "teaching/smiling-in-class": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgC06dwLhFath3LW5+KUYHoQuAD8Wm08iJN0QkwloOKCKkXBSlgRZm79vEa6Ml5An3ueF5D1oQ7iPeiRkdeFWOY/teIOEyLhUJ4Rv2dB//JNlarhF9NT9Wx370+xEpU3R4H0QYOFAM+GendLLi0FOuhxhPPC1Z/A6XNvrF6XuIK5n96eAAAA"
+ },
+ "clinic/parallel-bars": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAwAgCdASoQAAsAA4BaJQBdgCIj86X+EXwtUAD+55/VncEBw/6byteobe+rrAWT1ZZHxPKji0nK8TZeoqRR4RRf1WejW0odon7fdUcWB+d8jJ1ir8O6ScAcjp7jB5v6VcOBYQJQJ0lW0FQAAAA="
+ },
+ "clinic/talking-through-results": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwAgCdASoQAAsAA4BaJZgC7AEOAHNSGIuOmAD+6CUqEWUOQEATx3z6O+qmprJkGEdU1brsLQiHbXXiTCV3FfZWGDw7zfBCV+Oyc6B+n6Ym38TkETMYTAJ26Vw1GsEAuogqAAAA"
+ },
+ "teaching/mat-therapy-class": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABwAgCdASoQAAsAA4BaJbACsDXAB5+0gNsd6L+AAPj1RVrf94PQshUOHbL/CsEYMs+SyZLMzJdlfsKNRETpjWR/buncdQvBwHEs9OEMSAE6Tyz7FePNp1JPX9ZTQ5oiEUlG68hvXYwGVH8nbIouOKUAApaMwYAA"
+ },
+ "children/guided-play": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADwAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JbAAD5XFEWcMeyD87RoYAAPxQpnw3v+BdW+4TqJzscmIhK5XnGkPZ+ZcteD35Jl1s7lCERKz9Z0zGW07QCHBEYoqJDKeR3kvd+0QB6F5PhoyCXww3VJKrsiu7jy0A9z1jyseJBzV8w0LcfY8AgJOZ6pTY2ZemRPEh3nlanJQmuB/SEcaNgcdw99/6HkgL+pdNf5vw9Z7LcbAuyp9bhZiA9AAAAA=="
+ },
+ "labs/exercise-lab-wide": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAsAA4BaJYgCdIExFXq9LN4btADhyGAU+Z0pIrbAxQSoO5UgXjkrNEAJ1inSU5TOmTiuDHHoRMMm0RwRq4Mc5vIowXwAAAA="
+ },
+ "clinic/registration-desk": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAwBACdASoQABgAPu1iqk2ppaQiMAgBMB2JZACdMoACXyNZivu5Yt9R14AA/oxec3kjLA6dYhkixAMclp1zeLisMlTx9TrSXnuKiiuVD56qGtGuVbAChtIYqoVlB0UVHR9NYL+XdqgojNiN/ltJf2/3nq9mZT9DJRAglZG11jf4fEAdtsclDR/vc/Vg2uOM/VOY43evILQfhTn6cG148vQqDpyMLF+cAAA="
+ },
+ "labs/consulting-room": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAsAA4BaJZgCdAC4pwNZTJWAAP5USKyoTol6DABEXXpBUl5elZwW6gZMfnpfl7b7Tbr0ALNOvzUo4retFkdJwH/ov81DUAAAAA=="
+ },
+ "labs/treatment-cubicles": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAsAA4BaJQBOgCLUKInuPWAA4Ate+2MMpFjBhODR3qMky1kGCQJJHyZCQXL7Ks25eyAA"
+ },
+ "labs/ultrasound-bay": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBACdASoQABgAPu1orU6ppiSiMAgBMB2JagCdMoRwAG7itIAAqx6zcYAA+Wes/LGMXqNWAIJoNfJBzfrduN4b9vdKMbjnMtPzcyW+VdVj4VCLGQbO6FqVCwIATvkD/P5Wm/r7hfY4UmQUJ0fRQS95vBIDOgfuJU5y0RmGxV3QAAAA"
+ },
+ "labs/ift-bay": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoQABgAPu1kqk4ppaQiMAgBMB2JZAC7MoR4GBZjQXzCjCoJ7gAA+0D2WKauGcvWt+zBMVAiVf7qMGFjS2zYbznHolp9uRNBZfODHeSnm5/FVFneBd5H013Pv2PRVA8zHTmXaBnP4BBLDY5AAAA="
+ },
+ "labs/cross-trainer": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAsAA4BaJZACdAC3cSfVNAAA+gIwP7ddP+OsC06kKBPIy4TPaEy96qs65iDkfkfoxp3i7+K3pb4d7ryzRdWAAAA="
+ },
+ "labs/gait-trainer-empty": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JQBadAz6caCCBCGy8APUYBhFAUdcecR7jxj5lyNunGtkQlN5nJma4aeMGS+eyZnVgnbe7xpqhy3IzIWu4B9p9OxYw89Jt4DNK+ibK7IAAAA=="
+ },
+ "children/therapy-floor": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAsAA4BaJbACdAD1QS0OMMAA/majD0kQKXFDdBf/ADNFZm7U0JNulozDp+3cVU6qE0bBqy2qo+6f6klDNno7SYbIW2z7s/bchRl+jFo/8EgAAAA="
+ },
+ "children/painted-wall": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQAQCdASoQAAsAA4BaJbAC7ABU3oAA9gJD7YvMqya+gtdboqUsmm0Vkkvd54rjCM5EM0D/Dm7awRY9257v8eWcZDeDH7l9XJnGeBoczh33nOzciK+XYJ+4EOODMQAA"
+ },
+ "children/therapy-swing": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoAJCME2+4LHBbP18y/WgwAA+2CPJ0HlWTw44emvjUvIpUNZNUxrWHnEGD6iEXvCeyzP/5MihzHH/BaYU3CKEq6euanwcwiz/1AIN9oHy6B7iHcrx/p9qpDUNV4zKf4igf+BDDZWcaO/ymaGg2eI/g24w5SjYopqiHt3vE7zC/IAAA=="
+ },
+ "children/trampoline-and-toys": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACwAgCdASoQAAsAA4BaJbACdH8AgqCxzaIoKN7RZvAA++tW+bRqVK11XTx2wcE2nWhjj3icqlD7KFcjJ5ps3qPc/04W14PbkgFfLMnjXRtWOiqcKUxNJEJ4cOO6eHvJpYcTDWPXgqAW7fFGst6sAAAA"
+ },
+ "children/ball-pool": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQAgCdASoQAAsAA4BaJbACdDXAOlRIjMwC7wbY4mYAAP70OeYbmcL6FATU/a/YYSZtdMyzY6fGSeW2NrHcAbxRZvnd7v9JtvUU2XQDc4P9LLo+mFx19v7q5lkQdD8hsn8DBh9f2CHEmj8cLnCtzaprdc1sMgNLj/AAAA=="
+ },
+ "teaching/bone-structure-lecture": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAsAA4BaJQBOgCFNyj/Gg2QAAP64Ozo+5uSV0t/0+tIbEps/23Rr7pMPZhR2tbUvssb7UPnjF5y5NDPMvM2EhVFzM5wj2EOfhcoQnSzAAA=="
+ },
+ "teaching/smart-classroom": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAsAA4BaJYwCdAEO4fr4qxoAAPy/0ZLDEWJCVCIh2GPK/+JeSFTvNTu4Af+L0VjoNymtKJkqNF9+dHhU4AAA"
+ },
+ "teaching/smart-screen-class": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAsAA4BaJYwC7ADiRXETtMAA/oII4rJEc4tJ7BzR0dKTkGauga8EYrWK1Xy2ClGuHygcmYuAQKi2MH2XCe926qdQAA=="
+ },
+ "teaching/touch-screen": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAsAA4BaJYgCdAYvrBZyBQAA/ta+En6xC8Jo1caUD/Bpl+pOdT6zWBR6rRMzIaypf1GnpolDMbTHSLFMf3UP6gOaA55e4splQXTL2tQxsVXiExaEAAAA"
+ },
+ "teaching/student-answering": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAQCdASoQAAsAA4BaJYwCdADOHw0AAP2aD0EH/dpUids0hQLV9CzLYFCkexPs/irmLv9Xttz4gcPcOyto9uPsetz2GzLocHHrQJC+f1CTqTWe9QhInUOfe0AAAA=="
+ },
+ "teaching/motor-unit-lecture": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAsAA4BaJQBOgCFaiARr0KRgAP62HpI8prRUOgIoLC1M/UvTpZKO7V/kLPiVRDRm2kzsdtstw38Ame5UXkunQJ72p3VFwAA="
+ },
+ "teaching/lecture-front-row": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAsAA4BaJQBOgCPUPMOsgbvAAP5qnDAroCOFsjIkbAQd1jlk4SEGFc1JB3U5ijtsU7DsRFwhLW/+BxWQnSG7lfFH1cSuWyzTYW6sl4AAAA=="
+ },
+ "teaching/written-work": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwAgCdASoQAAsAA4BaJbACdAYtBq/b3y7cZAD+9aHwAa7EOF4R1L0ueSevD47S2or3KSG+l6Ly23b13OUqEackDAri/rSCXv7vl+o0nfqTlfUGkMxG5qSHcVHCtAac7rKVx09rSNn/tIE/mfYKkr+4AAA="
+ },
+ "teaching/written-session": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwAgCdASoQAAsAA4BaJZACdAC9MCKxg8OSwAD+gdqIY+KfAo7ojhLcA+ifNefjAiWLlwgjm2LrSKKvHa2qb9nxlJ6jT+2Qm+QJ2Iomg0fjui+jd/JLlCO0F2iKAAAA"
+ },
+ "campus/courtyard": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAsAA4BaJagCdAEe4HfxDEnoAP7Je4m1RIxxG+7qUZAIuqxt7llWP/e6z8UyLhQkuRyfMZujHhObBZdQPJf4usPU4nwFBrTpBTYKU0jY794kP7yBf2UwAAA="
+ },
+ "campus/corridor-walk": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDCgBjeAwS4WRjqsXF350AA/u1qSq8CroxbPV/zopS3CeqLtTdKD4OcYUQT+Ga3SAGjX9w84D6tPB93QaoaKUD+FE0bjKgcHCbW9F689+6vDg1/aDl9raE40ogshT9Purn33e4M7WRjw+8p3eKdvnkcabIkAAA="
+ },
+ "teaching/question-in-class": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAsAA4BaJQBOgCP34ygJPMAA+3S3SBa4urF8whWYHVcggDyFhjoS5WtHBndLeDoDSQAkH7FfhwTQMh+Q/AsxOXbohuKO87reqfs+gAA="
+ },
+ "teaching/class-discussion": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABQAgCdASoQAAsAA4BaJYwCdAYvXQ3DBobZgQAA/t2QhwNHB5F7mH5OWvMxTmLEb6ArVbhnJ3FiQEZt2vo69lXY/Och5Wh/wsNnIyfDbj8s4GIhtovLNyI9wAA="
+ },
+ "teaching/record-books": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAQCdASoQAAsAA4BaJYwC7AB2JPFvgAD+sAmiotmdMbcqrp6bYkQUg4qYXLaoF7/vsAb2UV9UHYGNGkpO3Hs7JjiAR39U9k8swjXV9OLMiCiyMkwoebQAfwAAAA=="
+ },
+ "teaching/group-practical": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABQAgCdASoQAAsAA4BaJbAC7AYtBUkpWzlFhloA/bcNN/PvPK7+70TPpg15jxEagp9HqpwcCJHejtsmWjVlMpsd5cizGFSWdUOzwpEiUDVw6jVMhA/EJnaK/0t5Bqu5xnM3VWoAAAA="
+ },
+ "teaching/learning-in-a-circle": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwAgCdASoQAAsAA4BaJbACsAEXdiVpnVda2gD9nRhJMgC3DNsIXCJzvdldURsppxlf/9CkPtGwO8zLH8jvUCgMwTQpXuj2YZqY4YhDFdxj24Zs1/OHKjoldTiWDMslkNMlUlET+S3RhfTPAuAAAA=="
+ },
+ "teaching/leg-raise-demonstration": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAsAA4BaJbACdAD8ZB/0KfTgQAD+ma2k9eTFhnVzop/Pg6ie2ZhfsEbWUPvvmrTGml0UwaHt/MOj4Taw9W40tkQvJKrO91U9/+vX/BSfsm4AAAA="
+ },
+ "teaching/writing-on-the-board": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAsAA4BaJYgCw7EQ7V+ivt0mgAD+yKHTewT76cnyhS2JX/z469bsQoViF7710trli5nEsYk4htRo8E5UWj5FvAb0KtJ+/F88hgxgAAA="
+ },
+ "teaching/drawing-on-screen": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAsAA4BaJZQC7AEet0QEQVnAAP6t449prumqnNvXKVPfejD66COUXGwoPA0S1EV06vKkYpRexKtOAea7zd93wAA="
+ },
+ "clinic/motion-therapy": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAsAA4BaJagC7AEKuxEqzoYgAP7zHWDIUanb2xCKHA59nVSMWOzIyWbqaQ1JcM/yzHHteiIM0xVqj0mJJKfV0ihlaYjUNWk3NeC7bra8hyjmBoAAAA=="
+ },
+ "clinic/arm-exercise": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoQABgAPu1kqU2ppaOiMAgBMB2JQBOmUABfh/47c8Rea6UeCrYEAP7HPMUxTMu/s92GL9VvAFpiDxuw6oQ9i/WZ9yDKkKYdpxfVyYeJExfSbtWMbGprgNjKtpZa/2XwCpPrrUpEm0TgyrZ8Tb8ygc/h+PIP0vc24VoOLOQUTIFiDaAA"
+ },
+ "clinic/walking-practice": {
+  "w": 1600,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZgCdMoBOAhEwqiym4mbckbyhAAD+dKYhzzBVaA1uGaCf2J3AFPETKRJc9KkXmjRkIni2DshDTQ8Je5SEbThyJn9sPsaC8/cJprxO6E9q5YnsjKLxTruDECrHphNr43We4NDECRwYUdPrq7x54bLd5icWhRf8AAA="
+ },
+ "labs/exercise-wall": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJaACdAEOfKLnHEAA/liRHYNFKuOs85pYlNKGfo8kR1B8OpNGjylu2nuJCqN4pzTuQnZmN6z9a6uAfI96cnwAAAA="
+ },
+ "labs/treatment-couches": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAsAA4BaJYgCdACqT3oqAAD+aCpZ99UxvP/2wztO/sjy8ISrXbuGHoiWOP95KnlrlwFkvAapHkgfqFNo94yvaK29EYsQnJ8wuT04fbVHpFMawAA="
+ },
+ "campus/br-prasad-block": {
+  "w": 2400,
+  "h": 884,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAYAA4BaJZwAAqFcy5B3kAD+7e7vQYsDUc2KCMTESFfRpBxTfqexecZ5N44nxJK4vk0QYT060CSkFYAAAA=="
+ },
+ "labs/library": {
+  "w": 2400,
+  "h": 1599,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwAgCdASoQAAsAA4BaJZACdAEQzTxpmJ854AD5NcSPIh0aiHxSllD0alQB3rXJcbLZejbIgUNulgGWK37BtYMp/ynDn7SxEECIc8ryBlh8BndzGLgU2V8umIfcDNktVAAAAA=="
+ },
+ "labs/portable-emg-kit": {
+  "w": 2049,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoQABMAPu1iqU2ppaOiMAgBMB2JZQAD5UHlnfnz2lq8PLGqwAD9wgQkcmJTLfTKdPnq6XuquJSY5lMjgdX9Rn1R1vsEhypn04YkuLpVriVPVlMgIA72WfzDl5OxJI0gCqL7BPNj+zH6urBAvmYg9Be5+vDVdvDrLpR3rBHv1hfy+ffEZ7pOj2yd4gAAAA=="
+ },
+ "people/secretary": {
+  "w": 1779,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAABQBACdASoQABYAPu1iqU2ppaOiMAgBMB2JbACdMoRwACx1Qp+EfWilQeVQAP7V66wFVZpnrHLL4gNEB36I5vniu1zbIWQr2ddesBqBzquwL5HdEnMfwQRymWKWGqvkAVpdM5k7rAiJudfADiDAs2CceszHge9xVUeboNdOq73YymUIxRo4Nbmj6D/QKSkq0R2Q9lbzJcTd9bDV5luKdawA"
+ },
+ "people/principal": {
+  "w": 2400,
+  "h": 1600,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAsAA4BaJbACsAYvrTRuHsy74AD+icRTyhGNpjnVJubgdcyC2qRqWmb2tm/EWMv4+yMvQgtvzeae5AUGRepNkx5sWtKvBU/mFUjseCl2tLrw+rrHFoOQAAA="
+ },
+ "people/founder": {
+  "w": 2094,
+  "h": 2400,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADwAwCdASoQABIAPu1iqU2ppaOiMAgBMB2JaAC7AYvCWMR6xgTT3AQAAP0rl4PT0EgdFPdlxN4U4IP4YpeXsAdwyBH5kRXnu5fPvmRDU+kbxtRXkQ29MeUGpVsMlVaKDwJKkD+eZsuNXELsawdOopXwubIQAAAA"
+ },
+ "campus/community-cleaning-drive": {
+  "w": 2400,
+  "h": 1800,
+  "widths": [
+   640,
+   1080,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwAgCdASoQAAwAA4BaJYwCdAEPdc/1K649AAD9rdvhywMBbNGDsXMZSLjrVJvLJvJbFyaGEl9k6tfX/aZnBlYq03KH6HzzU3NzYgMc/ojyeZC4034B1c/VcGgAAA=="
+ }
+}

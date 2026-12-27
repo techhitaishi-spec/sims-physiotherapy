@@ -1,0 +1,26 @@
+{
+  "name": "sims-physiotherapy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SIMS College of Physiotherapy, Guntur: website",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "photos": "node scripts/optimize-photos.mjs",
+    "test:site": "node scripts/check-site.mjs"
+  },
+  "dependencies": {
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2"
+  }
+}
